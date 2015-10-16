@@ -12,6 +12,6 @@ The XC team along with partner institutions and open source collaborators plan t
 
 The NCIP Protocol consists of a large number of services. The NCIP Toolkit uses a subset of these services. Through code contributions from the open source community, it is our hope that the inventory of supported NCIP services can grow beyond those needed for Discovery Interfaces and start to fill other circulation related needs.
 
-We have have created a [Test Bed](../wiki/Test Bed) where you can try out a set of NCIP serices.
+We have have created a [Test Bed](Test Bed) where you can try out a set of NCIP serices.
 
 An outstanding overview (and story) of what is involved in building a new connector can be found at http://journal.code4lib.org/articles/5608. It details the work that Lehigh University did to write a connector for Symphony.
