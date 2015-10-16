@@ -211,11 +211,7 @@ NOTE: the above technique (defining a Context) is only useable within a webapp. 
 |CoreConfiguration.SVPClassesAllowNullScheme|(The package name is ommitted from the classes in the following list; do _not_ omit the package name in setting the property.)<p />AgencyElementType, ItemElementType, RequestElementType, UserElementType|This specifies the SchemeValuePair sub-classes that are not _required_ to have a Scheme attribute.|
 |CoreConfiguration.AddedSVPClassesAllowNullScheme|null         |Set this to a comma-delimited list of the names of any _additional_ SchemeValuePair sub-classes that are not _required_ to have a Scheme attribute. These will be used in addition to classes in the CoreConfiguration.SVPClassesAllowNullScheme list.|
 |ConnectorConfiguration.ConfigClass|DefaultConnectorConfiguration|Set this to the name of the class that specifies the configuration information for the connector, e.g.:<p />`ConnecvtorConfiguration.ConfigClass=org.extensiblecatalog.ncip.v2.millennium.MillenniumConfiguration`|
-|
-
-&lt;NCIP-service-name&gt;
-
-Service.Class|(varies)     |For each supported service, this identifies the class that implements that service. If you want to disable a service that is, by default, enabled for your connector, you should change this property for that service to the value 'org.extensiblecatalog.ncip.v2.common.DefaultService'.|
+|&lt;NCIP-service-name&gt; Service.Class|(varies)     |For each supported service, this identifies the class that implements that service. If you want to disable a service that is, by default, enabled for your connector, you should change this property for that service to the value 'org.extensiblecatalog.ncip.v2.common.DefaultService'.|
 |NCIPServiceValidatorConfiguration.AddDefaultNamespaceURI|false        |Set this to `true` if the NCIP messages coming into the Toolkit do not have a namespace; this will cause the Toolkit to add the XML namespace for NCIP to the document and allow the Toolkit to process the messages.|
 |NCIPServiceValidatorConfiguration.DefaultNamespaceURI|http://www.niso.org/2008/ncip|This supplies the default namespace URI included in every NCIP message produced by the Toolkit.|
 |NCIPServiceValidatorConfiguration.NamespaceURIs|http://www.niso.org/2008/ncip|This comma-separated list supplies the namespace URIs that will be recognized by the Toolkit.|
@@ -227,4 +223,4 @@ Service.Class|(varies)     |For each supported service, this identifies the clas
 |ToolkitConfiguration.LocalPropertiesFileTitle|null         |(For developers.)<p />If set, this will appear in the properties object used by the Toolkit to perform configuration, and can be inspected while debugging or written to a log file.|
 |TranslatorConfiguration.LogMessages|false        |(For developers.)<p />Set this to `true` if you want the Toolkit to write incoming and outgoing NCIP messages to the log. This can be helpful during debugging, but you should be _not_ use this in production as it will cause user credentials and other personal information to be written the the log file.|
 |TranslatorConfiguration.MessagesLoggingLevel|INFO         |(For developers.)<p />Set this to the log4j logging level (`ERROR, WARN, INFO, or DEBUG`) at which you want to log NCIP messages (see TranslatorConfiguration.LogMessages).|
-|DozerTranslatorConfiguration.MappingFiles|ncipv2\_mappings.xml|(For developers.)<p />Set this to the Dozer mapping file you want to use to control copying data from the JAXB-generated classes to the Toolkit's service package classes.
+|DozerTranslatorConfiguration.MappingFiles|ncipv2\_mappings.xml|(For developers.)<p />Set this to the Dozer mapping file you want to use to control copying data from the JAXB-generated classes to the Toolkit's service package classes.|
