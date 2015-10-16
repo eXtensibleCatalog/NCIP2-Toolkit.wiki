@@ -13,7 +13,7 @@ This example shows how to override the library name in the Dummy connector's con
 </Context>
 
 ```
-See [below](DummyConfiguration#Connector_Properties) for the complete list of all Dummy connector properties and their use.
+See [below](DummyConfiguration#Connector Properties) for the complete list of all Dummy connector properties and their use.
 
 # Connector Properties
 
