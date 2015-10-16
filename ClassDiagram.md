@@ -5,7 +5,7 @@ Class diagram overview for NCIP services.
 
 # Interacting with Translator and Message Handler
 
-http://www.extensiblecatalog.org/doc/MST/class1.JPG
+![](http://www.extensiblecatalog.org/doc/MST/class1.JPG)
 
 
 This diagram shows the relationship between the NCIPServlet class, the Translator interface and the MessageHandler class. The essence of the relationship is shown by the following (simplified code) from the NCIPServlet’s doPost method:
