@@ -1,6 +1,6 @@
-The [eXtensible Catalog (XC) project](http://www.extensiblecatalog.org) project is working to design and develop a set of open-source applications that will provide libraries with an alternative way to reveal their collections to library users.
+The [eXtensible Catalog (XC) project](https://www.extensiblecatalog.org) project is working to design and develop a set of open-source applications that will provide libraries with an alternative way to reveal their collections to library users.
 
-Please visit our project website at http://www.extensiblecatalog.org for a more complete overview of the eXtensible Catalog project and the software we are creating.
+Please visit our project website at https://www.extensiblecatalog.org for a more complete overview of the eXtensible Catalog project and the software we are creating.
 
 NCIP Toolkit (version 2.0 of NCIP protocol)
 Note: This project is continuing from XC NCIP Toolkit ver. 1 of standard
